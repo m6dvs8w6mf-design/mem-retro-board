@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-01T11:05:14.651Z",
+  "updatedAt": "2026-12-02T08:53:07.100Z",
   "source": "https://flymemphis.com/wp-content/flightdata/data.xml",
   "departures": [
     {
-      "date": "12/01/26",
+      "date": "12/02/26",
       "claim": "",
       "remarks": "On Time",
-      "gate": "2",
-      "actualtime": "0512",
-      "scheduletime": "0512",
-      "city": "CHARLOTTE",
-      "flightnumber": "5136",
+      "gate": "6",
+      "actualtime": "0524",
+      "scheduletime": "0524",
+      "city": "DALLAS FT. WORT",
+      "flightnumber": "1940",
       "airlinecode": "AA",
       "indicator": "D",
       "type": "D",
-      "scheduled": "5:12 AM"
+      "scheduled": "5:24 AM"
     },
     {
-      "date": "12/01/26",
+      "date": "12/02/26",
       "claim": "",
       "remarks": "On Time",
-      "gate": "1",
+      "gate": "7",
       "actualtime": "0525",
       "scheduletime": "0525",
       "city": "CHICAGO/MIDWAY",
@@ -31,38 +31,24 @@
       "scheduled": "5:25 AM"
     },
     {
-      "date": "12/01/26",
+      "date": "12/02/26",
       "claim": "",
       "remarks": "On Time",
-      "gate": "4",
-      "actualtime": "0530",
-      "scheduletime": "0530",
-      "city": "MIAMI",
-      "flightnumber": "418",
+      "gate": "8",
+      "actualtime": "0529",
+      "scheduletime": "0529",
+      "city": "CHICAGO-OHARE",
+      "flightnumber": "4608",
       "airlinecode": "AA",
       "indicator": "D",
       "type": "D",
-      "scheduled": "5:30 AM"
+      "scheduled": "5:29 AM"
     },
     {
-      "date": "12/01/26",
-      "claim": "",
-      "remarks": "Now 5:50 AM",
-      "gate": "6",
-      "actualtime": "0550",
-      "scheduletime": "0536",
-      "city": "DALLAS FT. WORT",
-      "flightnumber": "1940",
-      "airlinecode": "AA",
-      "indicator": "D",
-      "type": "D",
-      "scheduled": "5:36 AM"
-    },
-    {
-      "date": "12/01/26",
+      "date": "12/02/26",
       "claim": "",
       "remarks": "On Time",
-      "gate": "3",
+      "gate": "1",
       "actualtime": "0555",
       "scheduletime": "0555",
       "city": "HOUSTON (HOBBY)",
@@ -71,15 +57,29 @@
       "indicator": "D",
       "type": "D",
       "scheduled": "5:55 AM"
+    },
+    {
+      "date": "12/02/26",
+      "claim": "",
+      "remarks": "On Time",
+      "gate": "19",
+      "actualtime": "0600",
+      "scheduletime": "0600",
+      "city": "WASHINGTON",
+      "flightnumber": "3399",
+      "airlinecode": "AA",
+      "indicator": "D",
+      "type": "D",
+      "scheduled": "6:00 AM"
     }
   ],
   "arrivals": [
     {
-      "date": "12/01/26",
+      "date": "12/02/26",
       "claim": "6B",
-      "remarks": "Now 8:00 AM",
+      "remarks": "Now 7:59 AM",
       "gate": "14",
-      "actualtime": "0800",
+      "actualtime": "0759",
       "scheduletime": "0805",
       "city": "ATLANTA",
       "flightnumber": "1149",
@@ -89,21 +89,21 @@
       "scheduled": "8:05 AM"
     },
     {
-      "date": "12/01/26",
+      "date": "12/02/26",
       "claim": "3B",
       "remarks": "On Time",
       "gate": "4",
-      "actualtime": "0853",
-      "scheduletime": "0853",
+      "actualtime": "0855",
+      "scheduletime": "0855",
       "city": "DALLAS FT. WORT",
       "flightnumber": "4104",
       "airlinecode": "AA",
       "indicator": "D",
       "type": "A",
-      "scheduled": "8:53 AM"
+      "scheduled": "8:55 AM"
     },
     {
-      "date": "12/01/26",
+      "date": "12/02/26",
       "claim": "7B",
       "remarks": "On Time",
       "gate": "13",
@@ -117,10 +117,10 @@
       "scheduled": "9:02 AM"
     },
     {
-      "date": "12/01/26",
+      "date": "12/02/26",
       "claim": "4B",
       "remarks": "On Time",
-      "gate": "5",
+      "gate": "7",
       "actualtime": "0915",
       "scheduletime": "0915",
       "city": "NASHVILLE",
@@ -131,7 +131,7 @@
       "scheduled": "9:15 AM"
     },
     {
-      "date": "12/01/26",
+      "date": "12/02/26",
       "claim": "6B",
       "remarks": "Now 9:23 AM",
       "gate": "12",
